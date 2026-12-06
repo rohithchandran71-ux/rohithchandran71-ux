@@ -111,15 +111,13 @@
 
 ## 💼 Internships
 
-<a href="https://www.elevanceskills.com/">
-<img src="https://img.shields.io/badge/ElevanceSkills-Full%20Stack%20Developer-0A66C2?style=for-the-badge&logo=dev.to&logoColor=white" alt="ElevanceSkills" />
+### <img src="https://img.shields.io/badge/ElevanceSkills-Full%20Stack%20Developer-0A66C2?style=for-the-badge&logo=dev.to&logoColor=white" alt="ElevanceSkills" />
 **Full Stack Developer Intern** 
 * Built and maintained full-stack web applications using modern frontend and backend technologies (React, Node.js, Express, MongoDB, REST APIs).
 * Implemented authentication, CRUD operations, API integrations, and responsive UI components.
 * Managed source code and project versions using Git and GitHub.
 
-<a href="https://www.upskillcampus.com/">
-<img src="https://img.shields.io/badge/upSkill%20Campus-Data%20Analytics-2E8B57?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="upSkill Campus" />
+### <img src="https://img.shields.io/badge/upSkill%20Campus-Data%20Analytics-2E8B57?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="upSkill Campus" />
 **Data Analytics Intern** 
 * Cleaned, processed, and analyzed datasets using Python (Pandas, NumPy) and SQL to uncover actionable insights.
 * Built interactive dashboards and visualizations using Power BI, Tableau, or Matplotlib.
