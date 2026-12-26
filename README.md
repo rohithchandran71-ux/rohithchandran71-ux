@@ -1,10 +1,10 @@
-<div>
+<div><centre>
 
 # Hi 👋, I'm Rohithchandran M
 
 ### 🚀 AI & Machine Learning Student | Python Developer | Future AI Engineer
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Python+Developer;Web+Developer;Design+Thinking+ML+Engineer;Always+Learning+New+Technologies;Open+Source+Enthusiast" />
-
+</centre>
 </div>
 
 ---
